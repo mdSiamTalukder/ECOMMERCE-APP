@@ -1,0 +1,241 @@
+/* ================================
+   Teachers Page
+================================ */
+
+.teachers-page {
+  background: #f8fafc;
+  color: #1e293b;
+}
+
+
+/* ================================
+   Hero
+================================ */
+
+.teachers-page-hero {
+  min-height: 360px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 80px 20px;
+  background: linear-gradient(
+    135deg,
+    #0f172a,
+    #1e3a8a
+  );
+  color: #ffffff;
+  text-align: center;
+}
+
+.teachers-page-hero-content {
+  max-width: 750px;
+}
+
+.teachers-page-label {
+  display: inline-block;
+  margin-bottom: 16px;
+  color: #60a5fa;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.teachers-page-hero h1 {
+  margin: 0 0 20px;
+  font-size: 48px;
+  line-height: 1.2;
+  font-weight: 800;
+}
+
+.teachers-page-hero h1 span {
+  color: #60a5fa;
+}
+
+.teachers-page-hero p {
+  max-width: 650px;
+  margin: 0 auto;
+  color: #cbd5e1;
+  font-size: 17px;
+  line-height: 1.8;
+}
+
+
+/* ================================
+   Teachers Section
+================================ */
+
+.teachers-page-section {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 90px 20px;
+}
+
+.teachers-page-header {
+  max-width: 700px;
+  margin: 0 auto 55px;
+  text-align: center;
+}
+
+.teachers-page-small-title {
+  display: inline-block;
+  margin-bottom: 12px;
+  color: #2563eb;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.teachers-page-header h2 {
+  margin: 0 0 15px;
+  color: #0f172a;
+  font-size: 36px;
+  font-weight: 800;
+}
+
+.teachers-page-header p {
+  margin: 0;
+  color: #64748b;
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+
+/* ================================
+   Teacher Grid
+================================ */
+
+.teachers-page-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+}
+
+
+/* ================================
+   Teacher Card
+================================ */
+
+.teachers-page-card {
+  overflow: hidden;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 18px;
+  box-shadow: 0 8px 25px rgba(15, 23, 42, 0.06);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.teachers-page-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 18px 40px rgba(15, 23, 42, 0.12);
+}
+
+
+/* ================================
+   Teacher Image
+================================ */
+
+.teachers-page-image {
+  height: 230px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(
+    135deg,
+    #dbeafe,
+    #eff6ff
+  );
+}
+
+.teachers-page-image span {
+  font-size: 100px;
+  line-height: 1;
+}
+
+
+/* ================================
+   Teacher Content
+================================ */
+
+.teachers-page-content {
+  padding: 24px;
+}
+
+.teachers-page-subject {
+  display: inline-block;
+  margin-bottom: 10px;
+  padding: 6px 12px;
+  border-radius: 20px;
+  background: #eff6ff;
+  color: #2563eb;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.teachers-page-content h3 {
+  margin: 0 0 8px;
+  color: #0f172a;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.teachers-page-role {
+  min-height: 48px;
+  margin: 0 0 15px;
+  color: #64748b;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.teachers-page-experience {
+  padding-bottom: 20px;
+  color: #475569;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+
+/* ================================
+   Card Footer
+================================ */
+
+.teachers-page-card-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 18px;
+  border-top: 1px solid #e2e8f0;
+}
+
+.teachers-page-social {
+  display: flex;
+  gap: 8px;
+}
+
+.teachers-page-social button {
+  width: 34px;
+  height: 34px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  border-radius: 50%;
+  background: #f1f5f9;
+  color: #475569;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.teachers-page-social button:hover {
+  background: #2563eb;
+  color: #ffffff;
+}
+
+.teachers-page-profile {
+  color: #2563eb;
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: color ;
+}

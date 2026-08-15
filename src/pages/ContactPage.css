@@ -1,0 +1,126 @@
+/* ================================
+   Contact Page
+================================ */
+
+.contact-page {
+  width: 100%;
+  background: #ffffff;
+}
+
+
+/* ================================
+   Hero
+================================ */
+
+.contact-page-hero {
+  min-height: 420px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 80px 20px;
+  background:
+    linear-gradient(
+      135deg,
+      #eff6ff 0%,
+      #ffffff 50%,
+      #eef2ff 100%
+    );
+  text-align: center;
+}
+
+.contact-page-hero-content {
+  max-width: 760px;
+  margin: 0 auto;
+}
+
+.contact-page-label {
+  display: inline-block;
+  margin-bottom: 18px;
+  color: #2563eb;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.contact-page-hero h1 {
+  margin: 0;
+  color: #0f172a;
+  font-size: 52px;
+  font-weight: 800;
+  line-height: 1.15;
+}
+
+.contact-page-hero h1 span {
+  display: block;
+  margin-top: 5px;
+  color: #2563eb;
+}
+
+.contact-page-hero p {
+  max-width: 650px;
+  margin: 22px auto 0;
+  color: #64748b;
+  font-size: 17px;
+  line-height: 1.8;
+}
+
+
+/* ================================
+   Contact Section Spacing
+================================ */
+
+.contact-page > .contact {
+  padding-top: 90px;
+  padding-bottom: 90px;
+}
+
+
+/* ================================
+   Responsive
+================================ */
+
+@media (max-width: 768px) {
+
+  .contact-page-hero {
+    min-height: 350px;
+    padding: 70px 20px;
+  }
+
+  .contact-page-hero h1 {
+    font-size: 40px;
+  }
+
+  .contact-page-hero p {
+    font-size: 15px;
+  }
+
+  .contact-page > .contact {
+    padding-top: 60px;
+    padding-bottom: 60px;
+  }
+
+}
+
+
+@media (max-width: 480px) {
+
+  .contact-page-hero {
+    min-height: 320px;
+    padding: 60px 16px;
+  }
+
+  .contact-page-label {
+    font-size: 11px;
+    letter-spacing: 1.5px;
+  }
+
+  .contact-page-hero h1 {
+    font-size: 32px;
+  }
+
+  .contact-page-hero p {
+    font-size: 14px;
+    line-height: 1.7;
+  }
+
+}

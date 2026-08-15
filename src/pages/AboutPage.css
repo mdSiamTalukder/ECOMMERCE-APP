@@ -1,0 +1,818 @@
+/* =========================
+   About Page
+========================= */
+
+.about-page {
+  width: 100%;
+  color: #0f172a;
+  background: #ffffff;
+}
+
+.about-page-container {
+  width: min(1200px, 92%);
+  margin: 0 auto;
+}
+
+
+/* =========================
+   Shared Label
+========================= */
+
+.about-page-label {
+  display: inline-block;
+
+  margin-bottom: 14px;
+
+  color: #2563eb;
+
+  font-size: 12px;
+  font-weight: 800;
+
+  letter-spacing: 1.5px;
+
+  text-transform: uppercase;
+}
+
+
+/* =========================
+   Page Hero
+========================= */
+
+.about-page-hero {
+  padding: 90px 0 85px;
+
+  background:
+    linear-gradient(
+      135deg,
+      #eff6ff 0%,
+      #ffffff 55%,
+      #f8fafc 100%
+    );
+
+  border-bottom: 1px solid #e2e8f0;
+
+  text-align: center;
+}
+
+.about-page-hero h1 {
+  max-width: 850px;
+
+  margin: 0 auto 20px;
+
+  color: #0f172a;
+
+  font-size: clamp(38px, 5vw, 62px);
+
+  font-weight: 800;
+
+  line-height: 1.1;
+
+  letter-spacing: -2px;
+}
+
+.about-page-hero h1 span {
+  display: block;
+
+  color: #2563eb;
+}
+
+.about-page-hero p {
+  max-width: 680px;
+
+  margin: 0 auto;
+
+  color: #64748b;
+
+  font-size: 16px;
+
+  line-height: 1.8;
+}
+
+.about-page-breadcrumb {
+  margin-top: 28px;
+
+  font-size: 13px;
+
+  font-weight: 600;
+}
+
+.about-page-breadcrumb a {
+  color: #2563eb;
+
+  text-decoration: none;
+}
+
+.about-page-breadcrumb span {
+  color: #94a3b8;
+}
+
+
+/* =========================
+   About Introduction
+========================= */
+
+.about-page-intro {
+  padding: 100px 0;
+}
+
+.about-page-intro-grid {
+  display: grid;
+
+  grid-template-columns: 0.9fr 1.1fr;
+
+  align-items: center;
+
+  gap: 80px;
+}
+
+
+/* Visual */
+
+.about-page-visual {
+  position: relative;
+
+  min-height: 430px;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+}
+
+.about-page-image {
+  width: min(100%, 390px);
+
+  aspect-ratio: 1 / 1;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  background:
+    linear-gradient(
+      135deg,
+      #2563eb,
+      #1d4ed8
+    );
+
+  border-radius: 30px;
+
+  color: #ffffff;
+
+  font-size: 120px;
+
+  box-shadow:
+    0 25px 60px rgba(37, 99, 235, 0.22);
+}
+
+.about-page-experience {
+  position: absolute;
+
+  right: 0;
+  bottom: 25px;
+
+  min-width: 165px;
+
+  padding: 20px;
+
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 5px;
+
+  background: #ffffff;
+
+  border: 1px solid #e2e8f0;
+
+  border-radius: 14px;
+
+  box-shadow:
+    0 15px 40px rgba(15, 23, 42, 0.12);
+}
+
+.about-page-experience strong {
+  color: #2563eb;
+
+  font-size: 30px;
+
+  line-height: 1;
+}
+
+.about-page-experience span {
+  color: #64748b;
+
+  font-size: 12px;
+
+  font-weight: 600;
+}
+
+
+/* Content */
+
+.about-page-content h2 {
+  margin: 0 0 22px;
+
+  color: #0f172a;
+
+  font-size: clamp(32px, 4vw, 46px);
+
+  line-height: 1.15;
+
+  letter-spacing: -1.5px;
+}
+
+.about-page-content h2 span {
+  display: block;
+
+  color: #2563eb;
+}
+
+.about-page-content > p {
+  margin: 0 0 16px;
+
+  color: #64748b;
+
+  font-size: 15px;
+
+  line-height: 1.8;
+}
+
+
+/* Features */
+
+.about-page-features {
+  margin-top: 30px;
+
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 18px;
+}
+
+.about-page-feature {
+  display: flex;
+
+  align-items: flex-start;
+
+  gap: 14px;
+}
+
+.about-page-feature > span {
+  width: 28px;
+  height: 28px;
+
+  flex-shrink: 0;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  background: #eff6ff;
+
+  color: #2563eb;
+
+  border-radius: 50%;
+
+  font-size: 13px;
+
+  font-weight: 800;
+}
+
+.about-page-feature strong {
+  display: block;
+
+  margin-bottom: 4px;
+
+  color: #0f172a;
+
+  font-size: 14px;
+}
+
+.about-page-feature p {
+  margin: 0;
+
+  color: #64748b;
+
+  font-size: 13px;
+
+  line-height: 1.6;
+}
+
+
+/* =========================
+   Mission & Vision
+========================= */
+
+.about-page-purpose {
+  padding: 100px 0;
+
+  background: #f8fafc;
+}
+
+.about-page-section-header {
+  max-width: 650px;
+
+  margin: 0 auto 50px;
+
+  text-align: center;
+}
+
+.about-page-section-header h2 {
+  margin: 0 0 15px;
+
+  color: #0f172a;
+
+  font-size: clamp(32px, 4vw, 44px);
+
+  line-height: 1.15;
+
+  letter-spacing: -1.5px;
+}
+
+.about-page-section-header h2 span {
+  color: #2563eb;
+}
+
+.about-page-section-header p {
+  margin: 0;
+
+  color: #64748b;
+
+  font-size: 15px;
+
+  line-height: 1.7;
+}
+
+.about-page-purpose-grid {
+  display: grid;
+
+  grid-template-columns: repeat(2, 1fr);
+
+  gap: 25px;
+}
+
+.about-page-purpose-card {
+  padding: 40px;
+
+  background: #ffffff;
+
+  border: 1px solid #e2e8f0;
+
+  border-radius: 18px;
+
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.about-page-purpose-card:hover {
+  transform: translateY(-5px);
+
+  box-shadow:
+    0 18px 40px rgba(15, 23, 42, 0.08);
+}
+
+.about-page-icon {
+  width: 52px;
+  height: 52px;
+
+  margin-bottom: 22px;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  background: #eff6ff;
+
+  border-radius: 13px;
+
+  font-size: 25px;
+}
+
+.about-page-purpose-card h3 {
+  margin: 0 0 12px;
+
+  color: #0f172a;
+
+  font-size: 21px;
+}
+
+.about-page-purpose-card p {
+  margin: 0;
+
+  color: #64748b;
+
+  font-size: 14px;
+
+  line-height: 1.8;
+}
+
+
+/* =========================
+   Why Choose Us
+========================= */
+
+.about-page-why {
+  padding: 100px 0;
+}
+
+.about-page-why-grid {
+  display: grid;
+
+  grid-template-columns: repeat(4, 1fr);
+
+  gap: 20px;
+}
+
+.about-page-why-card {
+  padding: 30px;
+
+  background: #ffffff;
+
+  border: 1px solid #e2e8f0;
+
+  border-radius: 16px;
+
+  transition:
+    transform 0.25s ease,
+    border-color 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.about-page-why-card:hover {
+  transform: translateY(-5px);
+
+  border-color: #bfdbfe;
+
+  box-shadow:
+    0 15px 35px rgba(15, 23, 42, 0.07);
+}
+
+.about-page-why-card > span {
+  color: #2563eb;
+
+  font-size: 13px;
+
+  font-weight: 800;
+}
+
+.about-page-why-card h3 {
+  margin: 18px 0 12px;
+
+  color: #0f172a;
+
+  font-size: 18px;
+}
+
+.about-page-why-card p {
+  margin: 0;
+
+  color: #64748b;
+
+  font-size: 13px;
+
+  line-height: 1.7;
+}
+
+
+/* =========================
+   Statistics
+========================= */
+
+.about-page-stats {
+  padding: 70px 0;
+
+  background:
+    linear-gradient(
+      135deg,
+      #1d4ed8,
+      #2563eb
+    );
+
+  color: #ffffff;
+}
+
+.about-page-stats-grid {
+  display: grid;
+
+  grid-template-columns: repeat(4, 1fr);
+
+  gap: 25px;
+}
+
+.about-page-stat {
+  padding: 10px;
+
+  text-align: center;
+
+  border-right: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.about-page-stat:last-child {
+  border-right: none;
+}
+
+.about-page-stat strong {
+  display: block;
+
+  margin-bottom: 8px;
+
+  font-size: 36px;
+
+  font-weight: 800;
+}
+
+.about-page-stat span {
+  font-size: 12px;
+
+  font-weight: 600;
+
+  opacity: 0.85;
+}
+
+
+/* =========================
+   Call To Action
+========================= */
+
+.about-page-cta {
+  padding: 100px 0;
+
+  background: #ffffff;
+}
+
+.about-page-cta-content {
+  max-width: 750px;
+
+  margin: 0 auto;
+
+  text-align: center;
+}
+
+.about-page-cta-content h2 {
+  margin: 0 0 18px;
+
+  color: #0f172a;
+
+  font-size: clamp(32px, 4vw, 48px);
+
+  line-height: 1.15;
+
+  letter-spacing: -1.5px;
+}
+
+.about-page-cta-content h2 span {
+  color: #2563eb;
+}
+
+.about-page-cta-content p {
+  max-width: 600px;
+
+  margin: 0 auto;
+
+  color: #64748b;
+
+  font-size: 15px;
+
+  line-height: 1.8;
+}
+
+.about-page-cta-actions {
+  margin-top: 30px;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  gap: 12px;
+}
+
+.about-page-primary-btn,
+.about-page-secondary-btn {
+  padding: 12px 22px;
+
+  border-radius: 8px;
+
+  font-size: 13px;
+
+  font-weight: 700;
+
+  text-decoration: none;
+
+  transition:
+    transform 0.2s ease,
+    background 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.about-page-primary-btn {
+  background: #2563eb;
+
+  color: #ffffff;
+
+  box-shadow:
+    0 8px 20px rgba(37, 99, 235, 0.2);
+}
+
+.about-page-primary-btn:hover {
+  background: #1d4ed8;
+
+  transform: translateY(-2px);
+}
+
+.about-page-secondary-btn {
+  background: #eff6ff;
+
+  color: #2563eb;
+}
+
+.about-page-secondary-btn:hover {
+  background: #dbeafe;
+
+  transform: translateY(-2px);
+}
+
+
+/* =========================
+   Tablet
+========================= */
+
+@media (max-width: 950px) {
+  .about-page-intro-grid {
+    grid-template-columns: 1fr;
+
+    gap: 55px;
+  }
+
+  .about-page-visual {
+    min-height: 380px;
+  }
+
+  .about-page-why-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .about-page-stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .about-page-stat:nth-child(2) {
+    border-right: none;
+  }
+
+  .about-page-stat:nth-child(-n + 2) {
+    padding-bottom: 25px;
+
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+  }
+}
+
+
+/* =========================
+   Mobile
+========================= */
+
+@media (max-width: 700px) {
+  .about-page-hero {
+    padding: 70px 0;
+  }
+
+  .about-page-hero h1 {
+    letter-spacing: -1px;
+  }
+
+  .about-page-intro,
+  .about-page-purpose,
+  .about-page-why,
+  .about-page-cta {
+    padding: 70px 0;
+  }
+
+  .about-page-visual {
+    min-height: 330px;
+  }
+
+  .about-page-image {
+    width: 280px;
+
+    font-size: 85px;
+  }
+
+  .about-page-experience {
+    right: 5px;
+
+    bottom: 10px;
+
+    min-width: 145px;
+
+    padding: 16px;
+  }
+
+  .about-page-experience strong {
+    font-size: 25px;
+  }
+
+  .about-page-purpose-grid,
+  .about-page-why-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .about-page-purpose-card {
+    padding: 30px;
+  }
+
+  .about-page-stats {
+    padding: 55px 0;
+  }
+
+  .about-page-stat strong {
+    font-size: 30px;
+  }
+
+  .about-page-cta-actions {
+    flex-direction: column;
+
+    width: 100%;
+  }
+
+  .about-page-primary-btn,
+  .about-page-secondary-btn {
+    width: 100%;
+
+    max-width: 260px;
+
+    text-align: center;
+  }
+}
+
+
+/* =========================
+   Small Mobile
+========================= */
+
+@media (max-width: 480px) {
+  .about-page-container {
+    width: 90%;
+  }
+
+  .about-page-hero {
+    padding: 60px 0;
+  }
+
+  .about-page-hero p {
+    font-size: 14px;
+  }
+
+  .about-page-content h2 {
+    font-size: 30px;
+  }
+
+  .about-page-section-header h2 {
+    font-size: 30px;
+  }
+
+  .about-page-visual {
+    min-height: 285px;
+  }
+
+  .about-page-image {
+    width: 235px;
+
+    font-size: 70px;
+
+    border-radius: 22px;
+  }
+
+  .about-page-experience {
+    right: 0;
+
+    bottom: 0;
+
+    min-width: 125px;
+
+    padding: 13px;
+  }
+
+  .about-page-experience strong {
+    font-size: 22px;
+  }
+
+  .about-page-experience span {
+    font-size: 10px;
+  }
+
+  .about-page-feature {
+    gap: 10px;
+  }
+
+  .about-page-purpose-card,
+  .about-page-why-card {
+    padding: 25px;
+  }
+}
